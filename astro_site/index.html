@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resonant Alchemy – Tarot &amp; Astrology</title>
+  <style>
+    /* Basic reset */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #eee;
+      background-color: #0a0a23;
+    }
+
+    /* Hero section */
+    .hero {
+      height: 100vh;
+      background-image: url('beb6fa74-45a0-4764-85e0-fad3bec0c9fb.png');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 2rem;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 10, 35, 0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 700px;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      color: #f5e8ff;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      margin-bottom: 1.5rem;
+      color: #d6cde2;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 1.6rem;
+      color: #0a0a23;
+      background: #e0b3ff;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Section styling */
+    section {
+      padding: 4rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #f5e8ff;
+      text-align: center;
+    }
+
+    .about p,
+    .services p {
+      margin-bottom: 1rem;
+      color: #cec6d6;
+      text-align: center;
+    }
+
+    .services .service-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .service-item {
+      background: #14142b;
+      padding: 1.5rem;
+      border-radius: 8px;
+      width: 250px;
+    }
+
+    .service-item h3 {
+      margin-bottom: 0.5rem;
+      color: #e0b3ff;
+    }
+
+    .service-item p {
+      color: #bfb8cc;
+      font-size: 0.9rem;
+    }
+
+    .cta {
+      text-align: center;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 1.5rem;
+    }
+
+    footer {
+      padding: 2rem;
+      text-align: center;
+      background: #0d0d2a;
+      color: #8c86a0;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Resonant Alchemy</h1>
+      <p>Tarot &amp; Astrology for Soulful Transformation</p>
+      <a href="#services" class="btn">Explore Services</a>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>
+      Welcome to Resonant Alchemy, a sacred space where ancient divination meets modern
+      insight. Led by Erica Simpson, an astrologer, tarot reader and executive coach,
+      Resonant Alchemy brings together intuitive guidance with grounded coaching to help
+      you align with your highest path. Every chart, card spread and conversation is an
+      invitation to uncover deeper wisdom and unlock your personal resonance.
+    </p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Services</h2>
+    <p>Choose the offering that speaks to your journey.</p>
+    <div class="service-list">
+      <div class="service-item">
+        <h3>Tarot Readings</h3>
+        <p>
+          Gain clarity and direction through intuitive card spreads. Whether you seek
+          guidance on relationships, career or personal growth, your reading offers
+          actionable insights and soulful support.
+        </p>
+      </div>
+      <div class="service-item">
+        <h3>Astrology Sessions</h3>
+        <p>
+          Explore your natal chart or upcoming transits. Decode your cosmic blueprint,
+          understand your strengths and cycles, and align decisions with cosmic timing.
+        </p>
+      </div>
+      <div class="service-item">
+        <h3>Alchemy Coaching</h3>
+        <p>
+          Integrate practical coaching with mystical tools. Over a series of sessions we
+          weave astrology, tarot and somatic practices into a bespoke program for
+          transformative change.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="cta">
+    <h2>Ready to Begin?</h2>
+    <p>
+      When you feel the call to explore your inner cosmos, I’m here to guide you.
+      Click below to schedule a session or reach out with any questions.
+    </p>
+    <a href="mailto:hello@resonant-alchemy.com" class="btn">Book a Session</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Resonant Alchemy. All rights reserved.</p>
+  </footer>
+</body>
+</html>
